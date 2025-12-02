@@ -1,0 +1,393 @@
+## AULA 1
+
+
+
+print("I competição de programação dá Start")
+
+ano = "II"
+
+print(ano, "competição de programação da Start")
+
+print(f"{ano} competição de programação da Start")
+
+ano = "III"
+cidade = "São Paulo"
+tema = "Inteligência Artificial"
+print(ano, "Competição de programação da start", "em", cidade, "com o tema", tema)
+
+
+nome_competicao = "Competição de Programação da Escola"
+numero_edicao = 5
+
+print(f"Bem-vindos à {nome_competicao}! Esta é a edição número {numero_edicao}.")
+
+## AULA 2
+
+
+livro_ficcao = 8
+livro_n_ficcao = 10
+livro_infantil = 6
+
+pontos_rodrigo = livro_ficcao + livro_n_ficcao + livro_infantil
+
+print(f"Os pontos totais do Rodrigo são {pontos_rodrigo}")
+
+
+
+# Desafio: calcular a pontuação da Ana
+pontos_ana = (2 * livro_ficcao) + (5 * livro_infantil)
+
+print(f"Os pontos totais da Ana são {pontos_ana}.")
+
+pontos_totais = pontos_rodrigo + pontos_ana
+
+print(f"O total de pontos acumulados por Rodrigo e Ana é {pontos_totais}.")
+
+
+
+
+# HORA DO DESAFIO
+
+fase_facil = 3 * 10       # 3 fases fáceis
+fase_media = 2 * 25       # 2 fases médias
+fase_dificil = 1 * 50     # 1 fase difícil
+fase_lendaria = 1 * 100   # 1 fase lendária
+
+pontuacao_total = fase_facil + fase_media + fase_dificil + fase_lendaria
+
+total_fases = 3 + 2 + 1 + 1
+
+media_pontos = pontuacao_total / total_fases
+
+print(f"A média de pontos por fase de Marcelo é {media_pontos:.2f}.")
+
+
+
+# AULA 3
+
+
+
+total_figurinhas = int(input("Digite o total de figurinhas no envelope:"))
+num_amigos = int(input("Digite o número de amigos de João:"))
+
+figurinhas_por_amigo = total_figurinhas // (num_amigos + 2)
+
+figurinhas_joao = 2 * figurinhas_por_amigo
+
+print(f"João recebeu {figurinhas_joao} figurinhas.")
+
+# Hora do Desafio
+
+total_moedas = int(input("Digite o total de moedas:"))
+total_piratas = int(input("Digite o total de piratas:"))
+num_navios = int(input("Digite o total de navios"))
+
+num_piratas_comuns = total_piratas - num_navios
+
+total_partes = num_piratas_comuns * 1 + num_navios * 2
+
+moedas_por_parte = total_moedas // total_partes
+
+moedas_por_capitao = moedas_por_parte * 2
+
+print(moedas_por_capitao)
+
+# Aula 4
+
+numero_de_alunos = int(input("Digite a quantidade de alunos: "))
+numero_de_monitores = int(input("Digite a quantidade de monitores: "))
+resposta_positiva = "sim, pode ir"
+resposta_negativa = "não pode ir"
+
+if numero_de_alunos + numero_de_monitores <= 50:
+    print(resposta_positiva)
+else:
+    print(resposta_negativa)
+
+# HORA DO DESAFIO
+
+quantidade_alunos = int(input("Digite a quantidade de alunos: "))
+quantidade_monitores = int(input("Digite a quantidade de monitores: "))
+
+quantidade_professores = 8
+
+total_pessoas = quantidade_alunos + quantidade_monitores + quantidade_professores
+
+capacidade_bondinho = 30
+
+if total_pessoas <= capacidade_bondinho:
+  print("Todos cabem no bondinho em uma única viagem.")
+else:
+  print("Será necessário dividir as pessoas em mais de uma viagem.")
+
+# HORA DO DESAFIO 2
+
+total_ingressos = 100
+limite_convidados = 20
+
+quantidade_alunos = int(input("Digite a quantidade de alunos: "))
+quantidade_monitores = int(input("Digite a quantidade de monitores: "))
+quantidade_convidados = int(input("Digite a quantidade de convidados: "))
+
+total_pessoas = quantidade_alunos + quantidade_monitores + quantidade_convidados
+
+if total_pessoas <= total_ingressos and quantidade_convidados <= limite_convidados:
+  print("É possível acomodar todos os participantes dentro dos limites.")
+elif total_pessoas > total_ingressos:
+  print("Não há ingressos suficientes para todos os participantes.")
+elif quantidade_convidados > limite_convidados:
+  print("O número de convidados excede o limite permitido.")
+else:
+  print("Não é possível acomodar todos os participantes devido à quantidade de ingressos e/ou convidados.")
+
+# AULA 5
+
+p = int(input())
+r = int(input())
+
+if p == 0:
+  print("A")
+else:
+  if r == 0:
+    print("B")
+  else:
+    print("C")
+
+
+
+p = int(input())
+r = int(input())
+q = int(input())
+
+if p == 0:
+  caminho_inicial = "A"
+else:
+  if r == 0:
+    caminho_inicial = "B"
+  else:
+    caminho_inicial = "C"
+
+if q == 1:
+  caminho_final = "D"
+else:
+  caminho_final = caminho_inicial
+
+print(caminho_final)
+
+
+p = int(input("Posição da porta P (0 ou 1): "))
+r = int(input("Posição da porta R (0 ou 0): "))
+
+if p == 0:
+    print("A")
+elif p == 1:
+    if r == 0:
+        print("B")
+    else: # r == 1
+
+
+# AULA 6
+
+
+def resolver_idade_filhos(idade_monica, idade_filho1, idade_filho2):
+  """
+  Calcula a idade do terceiro filho e identifica o mais velho.
+
+  Args:
+    idade_monica: A idade de Dona Mônica.
+    idade_filho1: A idade do primeiro filho.
+    idade_filho2: A idade do segundo filho.
+
+  Returns:
+    Uma tupla contendo a idade do terceiro filho e a idade do filho mais velho.
+  """
+
+  idade_filho3 = idade_monica - idade_filho1 - idade_filho2
+
+  idade_mais_velho = max(idade_filho1, idade_filho2, idade_filho3)
+
+  return idade_filho3, idade_mais_velho
+
+idade_monica = int(input("Digite a idade de Dona Mônica: "))
+idade_filho1 = int(input("Digite a idade do primeiro filho: "))
+idade_filho2 = int(input("Digite a idade do segundo filho: "))
+
+idade_terceiro, idade_mais_velho = resolver_idade_filhos(idade_monica, idade_filho1, idade_filho2)
+
+print(f"A idade do terceiro filho é: {idade_terceiro}")
+print(f"A idade do filho mais velho é: {idade_mais_velho}")
+
+
+paginas_livro1 = int(input())
+paginas_livro2 = int(input())
+paginas_livro3 = int(input())
+paginas_livro4 = int(input())
+paginas_livro5 = int(input())
+
+maior_paginas = max(paginas_livro1, paginas_livro2, paginas_livro3, paginas_livro4, paginas_livro5)
+
+print(maior_paginas)
+
+
+
+def calcula_lider(tempo_total, tempo1, tempo2):
+    tempo3 = tempo_total - tempo1 - tempo2
+    mais_experiente = max(tempo1, tempo2, tempo3)
+    return tempo3, mais_experiente
+
+nome1 = input("Nome do primeiro candidato: ")
+nome2 = input("Nome do segundo candidato: ")
+nome3 = input("Nome do terceiro candidato: ")
+
+tempo1 = int(input("Tempo de experiência do primeiro candidato: "))
+tempo2 = int(input("Tempo de experiência do segundo candidato: "))
+tempo_total = int(input("Tempo total de experiência dos três: "))
+
+tempo3, mais_experiente = calcula_lider(tempo_total, tempo1, tempo2)
+
+print("Tempo de experiência do terceiro candidato:", tempo3)
+print("O mais experiente tem:", mais_experiente, "anos de experiência.")
+
+# AULA 7
+
+
+numero = int(input("Digite um número para ver a tabuada: "))
+
+print(f"Tabuada do {numero}:")
+for i in range(1, 11):
+  resultado = numero * i
+  print(f"{numero} x {i} = {resultado}")
+
+numero = int(input("Digite um número para somar com os valores de 1 a 10: "))
+
+print(f"Somas do {numero} com valores de 1 a 10:")
+for i in range(1, 11):
+  resultado = numero + i
+  print(f"{numero} + {i} = {resultado}")
+
+def tabela_logaritmica(base):
+  """
+  Exibe os resultados das potências de uma base de 1 a 10.
+
+  Args:
+    base: O número base para calcular as potências.
+  """
+  print(f"Tabela logarítmica (base {base}):")
+  for expoente in range(1, 11):
+    resultado = base ** expoente
+    print(f"{base}^{expoente} = {resultado}")
+
+tabela_logaritmica(2)
+print("-" * 20)
+tabela_logaritmica(3)
+print("-" * 20)
+tabela_logaritmica(10)
+
+# AULA 8
+
+
+
+soma_idades = 36
+
+# idade_aluno1 = x
+# idade_aluno2 = 2 * x
+# idade_aluno3 = x
+
+# x + 2*x + x = 36
+# 4*x = 36
+
+idade_aluno1 = soma_idades // 4
+
+idade_aluno2 = 2 * idade_aluno1
+idade_aluno3 = idade_aluno1
+
+print(f"A idade do primeiro aluno é: {idade_aluno1}")
+print(f"A idade do segundo aluno é: {idade_aluno2}")
+print(f"A idade do terceiro aluno é: {idade_aluno3}")
+
+# AULA 9
+
+
+Meu Desafio de Programação em Python
+Enunciado:
+
+Você é um programador que trabalha para um parque temático futurista chamado "Parque dos Robôs". Neste parque, visitantes interagem com robôs inteligentes em arenas. Cada robô tem um nome, uma bateria e uma quantidade de pontos de ataque. Quando dois robôs se enfrentam, aquele com maior energia final (bateria + ataque) vence. Se a energia for igual, é empate.
+
+Sua missão é criar um programa que simule uma batalha entre dois robôs e determine o vencedor.
+
+Problema:
+
+O programa deve simular uma batalha entre dois robôs, comparando sua energia total (soma da bateria e pontos de ataque). O robô com maior energia vence. O programa deve imprimir o nome do robô vencedor ou informar que houve empate.
+
+Dados de Entrada:
+
+O programa deve receber as seguintes informações:
+
+Nome do Robô 1 (texto)
+
+Bateria do Robô 1 (número inteiro)
+
+Ataque do Robô 1 (número inteiro)
+
+Nome do Robô 2 (texto)
+
+Bateria do Robô 2 (número inteiro)
+
+Ataque do Robô 2 (número inteiro)
+
+Saída Esperada:
+
+O programa deve exibir uma das três mensagens, dependendo do resultado da batalha:
+
+"Vencedor: [Nome do Robô 1]", se o Robô 1 tiver mais energia.
+
+"Vencedor: [Nome do Robô 2]", se o Robô 2 tiver mais energia.
+
+"Empate entre [Nome do Robô 1] e [Nome do Robô 2]!", se ambos tiverem a mesma energia.
+
+
+
+nome_robo1 = input("Nome do Robô 1: ")
+bateria_robo1 = int(input("Bateria do Robô 1: "))
+ataque_robo1 = int(input("Ataque do Robô 1: "))
+
+nome_robo2 = input("Nome do Robô 2: ")
+bateria_robo2 = int(input("Bateria do Robô 2: "))
+ataque_robo2 = int(input("Ataque do Robô 2: "))
+
+energia_total_robo1 = bateria_robo1 + ataque_robo1
+energia_total_robo2 = bateria_robo2 + ataque_robo2
+
+if energia_total_robo1 > energia_total_robo2:
+  print(f"Vencedor: {nome_robo1}")
+elif energia_total_robo2 > energia_total_robo1:
+  print(f"Vencedor: {nome_robo2}")
+else:
+  print(f"Empate entre {nome_robo1} e {nome_robo2}!")
+
+import random
+
+numero_secreto = random.randint(1, 20)  # Defina o número secreto aqui, entre 1 e 20
+tentativas = 0
+max_tentativas = 5
+
+print("Bem-vindo ao jogo de adivinhação!")
+print(f"Tente adivinhar o número secreto entre 1 e 20. Você tem {max_tentativas} tentativas.")
+
+for tentativas in range(max_tentativas):
+  try:
+    palpite = int(input("Digite o seu palpite: "))
+  except ValueError:
+    print("Entrada inválida. Por favor, digite um número inteiro.")
+    continue
+
+  if palpite == numero_secreto:
+    print("Parabéns! Você acertou o número!")
+    break
+  elif palpite < numero_secreto:
+    print("O número secreto é maior.")
+  else:
+    print("O número secreto é menor.")
+
+if palpite != numero_secreto:
+  print(f"Você perdeu! O número secreto era {numero_secreto}.")
